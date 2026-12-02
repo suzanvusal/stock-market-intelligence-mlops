@@ -1,6 +1,6 @@
-# Daily Market Intelligence — 2026-11-30
+# Daily Market Intelligence — 2026-12-02
 
-- Generated: 2026-11-30 22:38 EST
+- Generated: 2026-12-02 06:38 EST
 - Purpose: educational market observation, not investment advice.
 - Prices are daily adjusted OHLCV from the configured public data source.
 
@@ -8,14 +8,14 @@
 
 | Symbol | Last date | Close | Daily return | RSI (14) | RSI interpretation | SMA 20 | SMA 50 | Trend |
 |---|---:|---:|---:|---:|---|---:|---:|---|
-| AAPL | 2026-11-30 | 354.00 | -1.27% | 53.85 | Middle range (30-70) | 349.52 | 343.64 | Above both SMAs |
-| MSFT | 2026-11-30 | 487.20 | -1.15% | 20.22 | Low RSI (<30) | 512.88 | 518.45 | Below both SMAs |
-| QQQ | 2026-11-30 | 658.15 | 1.10% | 44.45 | Middle range (30-70) | 661.90 | 704.47 | Below both SMAs |
-| RY.TO | 2026-11-30 | 268.74 | 0.29% | 26.33 | Low RSI (<30) | 278.88 | 279.47 | Below both SMAs |
-| SHOP.TO | 2026-11-30 | 196.02 | -3.39% | 42.87 | Middle range (30-70) | 201.18 | 216.58 | Below both SMAs |
-| SPY | 2026-11-30 | 732.92 | 0.63% | 42.78 | Middle range (30-70) | 737.14 | 756.63 | Below both SMAs |
-| VFV.TO | 2026-11-30 | 186.20 | 0.44% | 45.72 | Middle range (30-70) | 186.17 | 190.41 | Mixed / between SMAs |
-| XEQT.TO | 2026-11-30 | 44.21 | 0.52% | 43.00 | Middle range (30-70) | 44.30 | 45.08 | Below both SMAs |
+| AAPL | 2026-12-01 | 351.19 | -0.79% | 53.13 | Middle range (30-70) | 350.17 | 343.89 | Above both SMAs |
+| MSFT | 2026-12-01 | 475.46 | -2.41% | 20.27 | Low RSI (<30) | 511.35 | 517.95 | Below both SMAs |
+| QQQ | 2026-12-01 | 670.01 | 1.80% | 48.80 | Middle range (30-70) | 661.34 | 703.04 | Mixed / between SMAs |
+| RY.TO | 2026-12-01 | 264.72 | -1.50% | 19.42 | Low RSI (<30) | 277.85 | 279.01 | Below both SMAs |
+| SHOP.TO | 2026-12-01 | 201.29 | 2.69% | 43.42 | Middle range (30-70) | 201.24 | 216.74 | Mixed / between SMAs |
+| SPY | 2026-12-01 | 739.05 | 0.84% | 46.13 | Middle range (30-70) | 736.48 | 755.94 | Mixed / between SMAs |
+| VFV.TO | 2026-12-01 | 187.62 | 0.76% | 42.75 | Middle range (30-70) | 186.15 | 190.30 | Mixed / between SMAs |
+| XEQT.TO | 2026-12-01 | 44.48 | 0.61% | 40.59 | Middle range (30-70) | 44.29 | 45.05 | Mixed / between SMAs |
 
 ### How to read the indicators
 
@@ -31,14 +31,14 @@ These labels describe historical data and are not standalone buy/sell signals.
 
 ## Baseline model experiment
 
-- **AAPL:** accuracy 0.463; balanced accuracy 0.473; test samples 41; test positive-target rate 0.512.
-- **MSFT:** accuracy 0.488; balanced accuracy 0.500; test samples 41; test positive-target rate 0.512.
-- **QQQ:** accuracy 0.512; balanced accuracy 0.481; test samples 41; test positive-target rate 0.439.
-- **RY.TO:** accuracy 0.537; balanced accuracy 0.478; test samples 41; test positive-target rate 0.439.
-- **SHOP.TO:** accuracy 0.488; balanced accuracy 0.489; test samples 41; test positive-target rate 0.512.
-- **SPY:** accuracy 0.439; balanced accuracy 0.431; test samples 41; test positive-target rate 0.463.
-- **VFV.TO:** accuracy 0.439; balanced accuracy 0.436; test samples 41; test positive-target rate 0.488.
-- **XEQT.TO:** accuracy 0.561; balanced accuracy 0.574; test samples 41; test positive-target rate 0.415.
+- **AAPL:** accuracy 0.512; balanced accuracy 0.506; test samples 41; test positive-target rate 0.488.
+- **MSFT:** accuracy 0.512; balanced accuracy 0.500; test samples 41; test positive-target rate 0.488.
+- **QQQ:** accuracy 0.488; balanced accuracy 0.465; test samples 41; test positive-target rate 0.439.
+- **RY.TO:** accuracy 0.585; balanced accuracy 0.500; test samples 41; test positive-target rate 0.415.
+- **SHOP.TO:** accuracy 0.512; balanced accuracy 0.513; test samples 41; test positive-target rate 0.512.
+- **SPY:** accuracy 0.463; balanced accuracy 0.457; test samples 41; test positive-target rate 0.463.
+- **VFV.TO:** accuracy 0.463; balanced accuracy 0.461; test samples 41; test positive-target rate 0.488.
+- **XEQT.TO:** accuracy 0.634; balanced accuracy 0.662; test samples 41; test positive-target rate 0.415.
 
 Model metrics are historical holdout results, not a forecast guarantee or a buy/sell recommendation.
 
