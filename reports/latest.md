@@ -1,6 +1,6 @@
-# Daily Market Intelligence — 2026-12-12
+# Daily Market Intelligence — 2026-12-15
 
-- Generated: 2026-12-12 01:24 EST
+- Generated: 2026-12-15 05:38 EST
 - Purpose: educational market observation, not investment advice.
 - Prices are daily adjusted OHLCV from the configured public data source.
 
@@ -8,14 +8,14 @@
 
 | Symbol | Last date | Close | Daily return | RSI (14) | RSI interpretation | SMA 20 | SMA 50 | Trend |
 |---|---:|---:|---:|---:|---|---:|---:|---|
-| AAPL | 2026-12-11 | 338.65 | -0.81% | 46.26 | Middle range (30-70) | 350.36 | 345.82 | Below both SMAs |
-| MSFT | 2026-12-11 | 439.91 | -0.38% | 32.79 | Middle range (30-70) | 481.89 | 510.34 | Below both SMAs |
-| QQQ | 2026-12-11 | 640.57 | 1.26% | 59.34 | Middle range (30-70) | 651.37 | 688.70 | Below both SMAs |
-| RY.TO | 2026-12-11 | 262.36 | 0.37% | 34.74 | Middle range (30-70) | 269.27 | 276.74 | Below both SMAs |
-| SHOP.TO | 2026-12-11 | 231.45 | 9.74% | 73.22 | High RSI (>70) | 201.92 | 217.56 | Above both SMAs |
-| SPY | 2026-12-11 | 705.29 | 0.25% | 57.33 | Middle range (30-70) | 725.29 | 748.92 | Below both SMAs |
-| VFV.TO | 2026-12-11 | 180.42 | 0.02% | 39.83 | Middle range (30-70) | 184.07 | 188.80 | Below both SMAs |
-| XEQT.TO | 2026-12-11 | 43.37 | -0.16% | 47.56 | Middle range (30-70) | 43.87 | 44.79 | Below both SMAs |
+| AAPL | 2026-12-14 | 332.67 | -1.77% | 34.13 | Middle range (30-70) | 349.18 | 345.80 | Below both SMAs |
+| MSFT | 2026-12-14 | 428.19 | -2.66% | 25.88 | Low RSI (<30) | 477.16 | 508.58 | Below both SMAs |
+| QQQ | 2026-12-14 | 631.80 | -1.37% | 43.04 | Middle range (30-70) | 648.96 | 686.34 | Below both SMAs |
+| RY.TO | 2026-12-14 | 257.42 | -1.88% | 29.82 | Low RSI (<30) | 267.86 | 276.34 | Below both SMAs |
+| SHOP.TO | 2026-12-14 | 236.81 | 2.32% | 78.51 | High RSI (>70) | 203.19 | 217.98 | Above both SMAs |
+| SPY | 2026-12-14 | 697.43 | -1.11% | 34.65 | Middle range (30-70) | 722.45 | 747.47 | Below both SMAs |
+| VFV.TO | 2026-12-14 | 179.03 | -0.77% | 41.85 | Middle range (30-70) | 183.61 | 188.47 | Below both SMAs |
+| XEQT.TO | 2026-12-14 | 43.03 | -0.78% | 48.35 | Middle range (30-70) | 43.78 | 44.73 | Below both SMAs |
 
 ### How to read the indicators
 
@@ -32,13 +32,13 @@ These labels describe historical data and are not standalone buy/sell signals.
 ## Baseline model experiment
 
 - **AAPL:** accuracy 0.390; balanced accuracy 0.500; test samples 41; test positive-target rate 0.390.
-- **MSFT:** accuracy 0.415; balanced accuracy 0.500; test samples 41; test positive-target rate 0.415.
-- **QQQ:** accuracy 0.537; balanced accuracy 0.514; test samples 41; test positive-target rate 0.463.
-- **RY.TO:** accuracy 0.561; balanced accuracy 0.479; test samples 41; test positive-target rate 0.415.
-- **SHOP.TO:** accuracy 0.488; balanced accuracy 0.479; test samples 41; test positive-target rate 0.512.
-- **SPY:** accuracy 0.439; balanced accuracy 0.442; test samples 41; test positive-target rate 0.488.
-- **VFV.TO:** accuracy 0.463; balanced accuracy 0.460; test samples 41; test positive-target rate 0.488.
-- **XEQT.TO:** accuracy 0.585; balanced accuracy 0.624; test samples 41; test positive-target rate 0.439.
+- **MSFT:** accuracy 0.390; balanced accuracy 0.500; test samples 41; test positive-target rate 0.390.
+- **QQQ:** accuracy 0.488; balanced accuracy 0.465; test samples 41; test positive-target rate 0.463.
+- **RY.TO:** accuracy 0.537; balanced accuracy 0.440; test samples 41; test positive-target rate 0.390.
+- **SHOP.TO:** accuracy 0.561; balanced accuracy 0.541; test samples 41; test positive-target rate 0.537.
+- **SPY:** accuracy 0.439; balanced accuracy 0.449; test samples 41; test positive-target rate 0.463.
+- **VFV.TO:** accuracy 0.463; balanced accuracy 0.458; test samples 41; test positive-target rate 0.488.
+- **XEQT.TO:** accuracy 0.561; balanced accuracy 0.603; test samples 41; test positive-target rate 0.439.
 
 Model metrics are historical holdout results, not a forecast guarantee or a buy/sell recommendation.
 
