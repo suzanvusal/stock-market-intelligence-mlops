@@ -1,6 +1,6 @@
-# Daily Market Intelligence — 2026-12-15
+# Daily Market Intelligence — 2026-12-16
 
-- Generated: 2026-12-15 05:38 EST
+- Generated: 2026-12-16 01:23 EST
 - Purpose: educational market observation, not investment advice.
 - Prices are daily adjusted OHLCV from the configured public data source.
 
@@ -31,12 +31,12 @@ These labels describe historical data and are not standalone buy/sell signals.
 
 ## Baseline model experiment
 
-- **AAPL:** accuracy 0.390; balanced accuracy 0.500; test samples 41; test positive-target rate 0.390.
-- **MSFT:** accuracy 0.390; balanced accuracy 0.500; test samples 41; test positive-target rate 0.390.
-- **QQQ:** accuracy 0.488; balanced accuracy 0.465; test samples 41; test positive-target rate 0.463.
+- **AAPL:** accuracy 0.375; balanced accuracy 0.500; test samples 40; test positive-target rate 0.375.
+- **MSFT:** accuracy 0.400; balanced accuracy 0.500; test samples 40; test positive-target rate 0.400.
+- **QQQ:** accuracy 0.525; balanced accuracy 0.507; test samples 40; test positive-target rate 0.475.
 - **RY.TO:** accuracy 0.537; balanced accuracy 0.440; test samples 41; test positive-target rate 0.390.
 - **SHOP.TO:** accuracy 0.561; balanced accuracy 0.541; test samples 41; test positive-target rate 0.537.
-- **SPY:** accuracy 0.439; balanced accuracy 0.449; test samples 41; test positive-target rate 0.463.
+- **SPY:** accuracy 0.425; balanced accuracy 0.432; test samples 40; test positive-target rate 0.475.
 - **VFV.TO:** accuracy 0.463; balanced accuracy 0.458; test samples 41; test positive-target rate 0.488.
 - **XEQT.TO:** accuracy 0.561; balanced accuracy 0.603; test samples 41; test positive-target rate 0.439.
 

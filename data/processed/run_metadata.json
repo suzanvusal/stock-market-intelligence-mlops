@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-15",
+  "run_date": "2026-12-16",
   "symbols_succeeded": [
     "AAPL",
     "MSFT",
@@ -12,10 +12,10 @@
   ],
   "symbols_failed": {},
   "rows": {
-    "AAPL": 251,
-    "MSFT": 251,
-    "SPY": 251,
-    "QQQ": 251,
+    "AAPL": 250,
+    "MSFT": 250,
+    "SPY": 250,
+    "QQQ": 250,
     "SHOP.TO": 251,
     "VFV.TO": 251,
     "XEQT.TO": 251,
