@@ -1,6 +1,6 @@
-# Daily Market Intelligence — 2026-12-24
+# Daily Market Intelligence — 2026-12-25
 
-- Generated: 2026-12-24 14:26 EST
+- Generated: 2026-12-25 14:14 EST
 - Purpose: educational market observation, not investment advice.
 - Prices are daily adjusted OHLCV from the configured public data source.
 
